@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "NewNes (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "NewNes (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
